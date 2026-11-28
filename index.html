@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Rachel Wang | Water Polo Recruiting Profile</title>
-<meta name="description" content="Rachel Wang - girls water polo recruiting profile: Archbishop Mitty High School, Stanford Water Polo Club, PAC Zone ODP. Game film, results and stats.">
+<meta name="description" content="Rachel Wang - girls water polo recruiting profile: Archbishop Mitty High School, Stanford Water Polo Club, PAC Zone ODP. Game film and results.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,300&display=swap" rel="stylesheet">
 <style>
@@ -58,6 +58,7 @@ nav ul a:hover{color:var(--white)}
 
 /* video */
 .feature video{width:100%;border-radius:14px;border:1px solid var(--line);background:#000}
+.feature iframe{width:100%;aspect-ratio:16/9;border-radius:14px;border:1px solid var(--line);background:#000;display:block}
 .feature .cap{margin-top:10px;color:var(--muted);font-size:.92rem}
 .vgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px;margin-top:28px}
 .vcard{background:var(--deep);border:1px solid var(--line);border-radius:12px;overflow:hidden}
@@ -126,7 +127,6 @@ footer{padding:28px 0;text-align:center;color:var(--muted);font-size:.82rem;bord
     <ul>
       <li><a href="#video">Video</a></li>
       <li><a href="#results">Results</a></li>
-      <li><a href="#stats">Stats</a></li>
       <li class="hide-sm"><a href="#profile">Profile</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
@@ -166,10 +166,8 @@ footer{padding:28px 0;text-align:center;color:var(--muted);font-size:.82rem;bord
     <div class="label">Game Film</div>
     <h2>Highlights &amp; Full Games</h2>
     <div class="feature">
-      <video controls preload="metadata" poster="https://potentialwjy.github.io/rachelwang/videopreview.png" playsinline>
-        <source src="https://potentialwjy.github.io/rachelwang/highlights_compressed.mp4" type="video/mp4">
-      </video>
-      <div class="cap">Featured: 2026 San Diego Cup Highlights · Stanford Water Polo Club</div>
+      <iframe src="https://www.youtube.com/embed/61BefQrVrjE" title="2026 Mitty High School Goals Highlights" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+      <div class="cap">Featured: 2026 Mitty High School Goals Highlights · Archbishop Mitty High School</div>
     </div>
     <div style="margin-top:34px" class="filters" id="vfilters"></div>
     <div class="vgrid" id="vgrid"></div>
@@ -186,22 +184,6 @@ footer{padding:28px 0;text-align:center;color:var(--muted);font-size:.82rem;bord
   </div>
 </section>
 
-<!-- ============ STATS ============ -->
-<section id="stats">
-  <div class="wrap">
-    <div class="label">Numbers</div>
-    <h2>Stats</h2>
-    <div class="statcards" id="statcards"></div>
-    <div class="tablewrap">
-      <table>
-        <thead><tr><th>Season</th><th>Team</th><th>GP</th><th>Goals</th><th>Assists</th><th>Steals</th><th>Exclusions Drawn</th><th>5M Drawn</th></tr></thead>
-        <tbody id="stattable"></tbody>
-      </table>
-    </div>
-    <p class="note">High school stats per MaxPreps / team stat sheets; club stats per tournament stat sheets.</p>
-  </div>
-</section>
-
 <!-- ============ PROFILE ============ -->
 <section id="profile">
   <div class="wrap">
@@ -213,7 +195,7 @@ footer{padding:28px 0;text-align:center;color:var(--muted);font-size:.82rem;bord
         <ul>
           <li><span>High School</span><span>Archbishop Mitty High School (San Jose, CA)</span></li>
           <li><span>Club</span><span>Stanford Water Polo Club</span></li>
-          <li><span>ODP</span><span>2026 PAC Zone Roster</span></li>
+          <li><span>ODP</span><span>2025 PAC Zone Dev Roster, Blue Team</span></li>
           <li><span>Primary Position</span><span>Attacker / Utility</span></li>
           <li><span>Secondary Position</span><span>Center Defender</span></li>
           <li><span>Shoots</span><span>Right-handed</span></li>
@@ -234,7 +216,7 @@ footer{padding:28px 0;text-align:center;color:var(--muted);font-size:.82rem;bord
       <div class="card ach" style="grid-column:1/-1">
         <h3>Achievements</h3>
         <ul>
-          <li>2026 PAC Zone Roster — USA Water Polo Olympic Development Program (ODP)</li>
+          <li>2025 PAC Zone Dev Roster, Blue Team</li>
           <li>2026 USCC Runner-up</li>
           <li>Volunteer coach — free summer 2026 swim &amp; water polo clinic for girls ages 6–15</li>
         </ul>
@@ -253,15 +235,14 @@ footer{padding:28px 0;text-align:center;color:var(--muted);font-size:.82rem;bord
       <div class="card">
         <h3>Rachel / Family</h3>
         <ul>
-          <li><span>Email</span><span class="tbd">TBD</span></li>
-          <li><span>Phone</span><span class="tbd">optional</span></li>
+          <li><span>Email</span><span><a href="mailto:potentialwjy@gmail.com">potentialwjy@gmail.com</a><br><a href="mailto:rachelwang0415@gmail.com">rachelwang0415@gmail.com</a></span></li>
         </ul>
       </div>
       <div class="card">
         <h3>Coach References</h3>
         <ul>
-          <li><span>High School Coach</span><span class="tbd">name · email</span></li>
-          <li><span>Club Coach</span><span class="tbd">name · email</span></li>
+          <li><span>High School Coach</span><span>Eve Okamura</span></li>
+          <li><span>Club Coach</span><span>Cathy Cantoni</span></li>
         </ul>
       </div>
     </div>
@@ -279,12 +260,11 @@ footer{padding:28px 0;text-align:center;color:var(--muted);font-size:.82rem;bord
 
 <script>
 /* =====================================================================
-   EDIT YOUR CONTENT HERE — add videos, tournaments and stats below.
+   EDIT YOUR CONTENT HERE — add videos and tournaments below.
    ===================================================================== */
 
 // VIDEOS: type "youtube" (paste the video ID), "file" (path in /videos) or "todo"
 const VIDEOS = [
-  { type:"youtube", src:"61BefQrVrjE", title:"2026 Mitty High School Goals Highlights", meta:"High School · Archbishop Mitty", cat:"High School" },
   { type:"file", src:"https://potentialwjy.github.io/rachelwang/highlights_compressed.mp4", poster:"https://potentialwjy.github.io/rachelwang/videopreview.png",
     title:"2026 San Diego Cup — Highlights", meta:"Club · Stanford WPC", cat:"Club" },
   { type:"todo", title:"Full game — add link", meta:"Club · Stanford WPC", cat:"Club" },
@@ -298,16 +278,10 @@ const EVENTS = [
     games:[], me:"Highlights in the Game Film section.", links:[] },
   { group:"Club", date:"2026", name:"USCC", place:"Runner-up", team:"Stanford WPC",
     games:[], me:"", links:[] },
-  { group:"ODP", date:"2026", name:"PAC Zone ODP Roster", place:"Selected", team:"Pacific Zone",
+  { group:"ODP", date:"2025", name:"PAC Zone Dev Roster", place:"Blue Team", team:"Pacific Zone",
     games:[], me:"", links:[] },
   { group:"High School", date:"Fall 2026", name:"Archbishop Mitty — Varsity / JV Season", place:"", team:"Archbishop Mitty",
     games:[], me:"Add tournaments, scores and Rachel's line (G / A / STL) here.", links:[] },
-];
-
-// STATS
-const STATS = [
-  { season:"Fall 2026", team:"Archbishop Mitty", gp:"", g:"", a:"", s:"", ex:"", p:"" },
-  { season:"2026", team:"Stanford WPC", gp:"", g:"", a:"", s:"", ex:"", p:"" },
 ];
 
 /* ============================ rendering ============================ */
@@ -345,14 +319,7 @@ function renderEvents(group){
     </div>`).join("") : `<p class="note">Coming soon.</p>`;
 }
 
-function renderStats(){
-  const sum = k => STATS.reduce((a,s)=>a+(parseInt(s[k])||0),0);
-  const cards = [["Goals","g"],["Assists","a"],["Steals","s"],["Exclusions Drawn","ex"]];
-  $("#statcards").innerHTML = cards.map(([k,f])=>`<div class="sc"><div class="n">${sum(f)||"—"}</div><div class="k">${k}</div></div>`).join("");
-  $("#stattable").innerHTML = STATS.map(s=>`<tr><td>${s.season}</td><td>${s.team}</td><td>${tbd(s.gp)}</td><td>${tbd(s.g)}</td><td>${tbd(s.a)}</td><td>${tbd(s.s)}</td><td>${tbd(s.ex)}</td><td>${tbd(s.p)}</td></tr>`).join("");
-}
-
-renderVideos("All"); renderEvents("High School"); renderStats();
+renderVideos("All"); renderEvents("High School");
 </script>
 </body>
 </html>
