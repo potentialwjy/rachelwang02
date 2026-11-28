@@ -42,6 +42,10 @@ nav ul a:hover{color:var(--white)}
 .hero h1{font-size:clamp(3.4rem,9vw,6.4rem);line-height:.92}
 .hero h1 span{color:var(--cyan)}
 .hero .tag{font-size:1.15rem;color:var(--muted);margin:14px 0 26px}
+.affil{list-style:none;padding:0;margin:16px 0 26px;display:flex;flex-direction:column;gap:12px}
+.affil li{display:flex;align-items:center;gap:14px;font-size:1.08rem;color:var(--white)}
+.affil img{width:48px;height:48px;border-radius:50%;object-fit:cover;background:#fff;flex:none;border:2px solid var(--line)}
+.affil img.pad{object-fit:contain;padding:5px}
 .facts{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:28px}
 .fact{background:rgba(15,76,138,.25);border:1px solid var(--line);border-radius:10px;padding:12px 14px}
 .fact .k{font-size:.72rem;color:var(--cyan);text-transform:uppercase;letter-spacing:.15em}
@@ -139,7 +143,11 @@ footer{padding:28px 0;text-align:center;color:var(--muted);font-size:.82rem;bord
     <div>
       <div class="label">Girls Water Polo · Class of 2030 (Freshman)</div>
       <h1>RACHEL<br><span>WANG</span></h1>
-      <p class="tag">Right-Handed Attacker · Archbishop Mitty High School · Stanford Water Polo Club</p>
+      <ul class="affil">
+        <li><img src="https://potentialwjy.github.io/rachelwang/logo/AMWP.png" alt="Archbishop Mitty Water Polo">Archbishop Mitty High School</li>
+        <li><img class="pad" src="https://cdn3.sportngin.com/attachments/logo_graphic/607c-178075576/brianflackN-v2-rev-A_medium.JPEG" alt="Stanford Water Polo Club">Stanford Water Polo Club</li>
+        <li><img class="pad" src="https://potentialwjy.github.io/rachelwang/logo/logo-usawp.svg" alt="USA Water Polo">USA Water Polo &middot; 2025 PAC Zone Dev Roster, Blue Team</li>
+      </ul>
       <div class="facts">
         <div class="fact"><div class="k">Primary</div><div class="v">Attacker / Utility</div></div>
         <div class="fact"><div class="k">Secondary</div><div class="v">Center Defender</div></div>
@@ -245,13 +253,6 @@ footer{padding:28px 0;text-align:center;color:var(--muted);font-size:.82rem;bord
           <li><span>Club Coach</span><span>Cathy Cantoni</span></li>
         </ul>
       </div>
-    </div>
-    <div class="logos">
-      <img src="https://potentialwjy.github.io/rachelwang/logo/logo-usawp.svg" alt="USA Water Polo" style="background:#fff;padding:6px">
-      <img src="https://potentialwjy.github.io/rachelwang/logo/odp-logo.png" alt="ODP">
-      <img src="https://potentialwjy.github.io/rachelwang/logo/AM.png" alt="Archbishop Mitty">
-      <img src="https://potentialwjy.github.io/rachelwang/logo/futures.png" alt="Futures Water Polo League">
-      <img src="https://potentialwjy.github.io/rachelwang/logo/logo-shores.png" alt="San Diego Cup" style="background:#fff">
     </div>
   </div>
 </section>
