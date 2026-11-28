@@ -115,6 +115,8 @@ td:first-child,th:first-child{text-align:left}
 .ach li::before{content:"★ ";color:var(--gold)}
 @media(max-width:760px){.two{grid-template-columns:1fr}}
 
+.hero-label{font-size:1.15rem;letter-spacing:.18em;font-weight:600}
+@media(max-width:640px){.hero-label{font-size:.95rem;letter-spacing:.12em}}
 /* results: three sources */
 .srcs{display:grid;grid-template-columns:repeat(3,1fr);gap:40px}
 .src img.cover{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
@@ -209,7 +211,7 @@ nav{background:rgba(255,255,255,.92);box-shadow:0 2px 12px rgba(15,76,138,.08)}
 <header class="hero" id="top">
   <div class="wrap grid">
     <div>
-      <div class="label">Girls Water Polo · Class of 2030 (Freshman)</div>
+      <div class="label hero-label">Girls Water Polo · Class of 2030 (Freshman)</div>
       <h1>RACHEL<br><span>WANG</span></h1>
       <ul class="affil">
         <li><img src="https://potentialwjy.github.io/rachelwang/logo/AMWP.png" alt="Archbishop Mitty Water Polo">Archbishop Mitty High School</li>
