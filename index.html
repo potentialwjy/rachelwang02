@@ -115,6 +115,13 @@ td:first-child,th:first-child{text-align:left}
 .ach li::before{content:"★ ";color:var(--gold)}
 @media(max-width:760px){.two{grid-template-columns:1fr}}
 
+/* gallery */
+.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px}
+.gallery figure{margin:0;border-radius:14px;overflow:hidden;border:1px solid var(--line);background:var(--deep)}
+.gallery a{display:block;aspect-ratio:4/3;overflow:hidden}
+.gallery img{width:100%;height:100%;object-fit:cover;transition:transform .3s}
+.gallery a:hover img{transform:scale(1.04)}
+.gallery figcaption{padding:10px 14px;font-size:.9rem;color:var(--muted)}
 /* contact */
 .contact{text-align:center}
 .contact p{color:var(--muted);max-width:620px;margin:0 auto 26px}
@@ -232,6 +239,21 @@ footer{padding:28px 0;text-align:center;color:var(--muted);font-size:.82rem;bord
           <li>Volunteer coach — free summer 2026 swim &amp; water polo clinic for girls ages 6–15</li>
         </ul>
       </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ GALLERY ============ -->
+<section id="gallery">
+  <div class="wrap">
+    <div class="label">Photos</div>
+    <h2>Gallery</h2>
+    <div class="gallery">
+      <figure><a href="2026_Mitty_CCS.JPG" target="_blank" rel="noopener"><img src="2026_Mitty_CCS.JPG" alt="2026 CCS Division 1 Runner-up · Archbishop Mitty Varsity" loading="lazy" onerror="this.closest('figure').remove()"></a><figcaption>2026 CCS Division 1 Runner-up · Archbishop Mitty Varsity</figcaption></figure>
+      <figure><a href="2026_USA%20Champion%20Cup.JPG" target="_blank" rel="noopener"><img src="2026_USA%20Champion%20Cup.JPG" alt="2026 USA Champion Cup · Runner-up · Stanford WPC" loading="lazy" onerror="this.closest('figure').remove()"></a><figcaption>2026 USA Champion Cup · Runner-up · Stanford WPC</figcaption></figure>
+      <figure><a href="2026%20ODP.JPG" target="_blank" rel="noopener"><img src="2026%20ODP.JPG" alt="2026 PAC Zone Development Blue Team · USA Water Polo ODP" loading="lazy" onerror="this.closest('figure').remove()"></a><figcaption>2026 PAC Zone Development Blue Team · USA Water Polo ODP</figcaption></figure>
+      <figure><a href="Rachel%20in%20water2.JPG" target="_blank" rel="noopener"><img src="Rachel%20in%20water2.JPG" alt="In action · Archbishop Mitty" loading="lazy" onerror="this.closest('figure').remove()"></a><figcaption>In action · Archbishop Mitty</figcaption></figure>
+      <figure><a href="2025%20Holiday%20Camp.jpg" target="_blank" rel="noopener"><img src="2025%20Holiday%20Camp.jpg" alt="2025 Holiday Camp" loading="lazy" onerror="this.closest('figure').remove()"></a><figcaption>2025 Holiday Camp</figcaption></figure>
     </div>
   </div>
 </section>
