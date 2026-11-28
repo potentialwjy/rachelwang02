@@ -115,6 +115,28 @@ td:first-child,th:first-child{text-align:left}
 .ach li::before{content:"★ ";color:var(--gold)}
 @media(max-width:760px){.two{grid-template-columns:1fr}}
 
+/* results: three sources */
+.srcs{display:grid;grid-template-columns:repeat(3,1fr);gap:40px}
+.src img.cover{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
+.src .head{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;margin-top:22px}
+.src .head h3{font-family:'DM Sans',sans-serif;font-weight:400;font-size:2.1rem;line-height:1.12;letter-spacing:0;color:var(--white)}
+.src .loc{font-size:.9rem;color:var(--muted);white-space:nowrap;padding-top:8px}
+.src .coach{margin-top:14px;color:var(--muted);font-size:1.05rem}
+.src .coach b{color:var(--white);opacity:.8}
+.src .team{margin-top:4px;font-size:1rem}
+.src hr{border:0;border-top:2px dashed var(--line);margin:16px 0}
+.src .ev{padding:10px 0;border-bottom:1px solid var(--line)}
+.src .ev:last-child{border-bottom:0}
+.src .ev .d{font-size:.82rem;color:var(--cyan);font-weight:600;text-transform:uppercase;letter-spacing:.08em}
+.src .ev .n{font-weight:600;font-size:1.05rem}
+.src .ev .place{display:inline-block;background:#fff3cd;color:#8a5a00;border-radius:6px;padding:1px 9px;font-size:.82rem;margin-left:6px;font-weight:500}
+.src .ev ul{list-style:none;margin-top:4px}
+.src .ev li{font-size:.9rem;color:var(--muted)}
+.src .ev li.w::before{content:"W ";color:#1a8f4a;font-weight:700}
+.src .ev li.l::before{content:"L ";color:#d62828;font-weight:700}
+.src .ev .me{font-size:.9rem;color:var(--muted);margin-top:2px}
+.src .ev a{font-size:.88rem}
+@media(max-width:900px){.srcs{grid-template-columns:1fr;gap:56px}.src img.cover{aspect-ratio:16/10}}
 /* gallery */
 .gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px}
 .gallery figure{margin:0;border-radius:14px;overflow:hidden;border:1px solid var(--line);background:var(--deep)}
@@ -221,8 +243,7 @@ nav{background:rgba(255,255,255,.92);box-shadow:0 2px 12px rgba(15,76,138,.08)}
   <div class="wrap">
     <div class="label">Season by Season</div>
     <h2>Tournaments &amp; Results</h2>
-    <div class="tabs" id="rtabs"></div>
-    <div id="rlist"></div>
+    <div class="srcs" id="rsrc"></div>
   </div>
 </section>
 
@@ -326,6 +347,15 @@ const VIDEOS = [
 
 // TOURNAMENTS: group = "High School" | "Club" | "ODP"
 // games: { r:"w"|"l", t:"Opponent 12-8" }   links: { label, url }
+const SOURCES = [
+  { group:"High School", title:"Archbishop Mitty High School", loc:"San Jose, CA", photo:"2026_Mitty_CCS.JPG",
+    coachLabel:"Head Coach", coach:"Eve Okamura", team:"Fall 2026 Season (Freshman) — Varsity" },
+  { group:"Club", title:"Stanford Water Polo Club", loc:"Stanford, CA", photo:"2026_USA%20Champion%20Cup.JPG",
+    coachLabel:"Club Coach", coach:"Cathy Cantoni", team:"Stanford WPC" },
+  { group:"ODP", title:"USA Water Polo", loc:"PAC Zone", photo:"2026%20ODP.JPG",
+    coachLabel:"", coach:"", team:"Olympic Development Program" },
+];
+
 const EVENTS = [
   { group:"Club", date:"2026", name:"San Diego Cup", place:"", team:"Stanford WPC",
     games:[], me:"Highlights in the Game Film section.", links:[] },
@@ -358,25 +388,27 @@ function renderVideos(cat){
   }).join("");
 }
 
-function renderEvents(group){
-  const groups = ["High School","Club","ODP"];
-  $("#rtabs").innerHTML = groups.map(g=>`<button class="${g===group?'on':''}" data-g="${g}">${g}</button>`).join("");
-  $("#rtabs").querySelectorAll("button").forEach(b=>b.onclick=()=>renderEvents(b.dataset.g));
-  const list = EVENTS.filter(e=>e.group===group);
-  $("#rlist").innerHTML = list.length ? list.map(e=>`
-    <div class="event">
-      <div class="d">${e.date}</div>
-      <div>
-        <h3>${e.name}${e.place?`<span class="place">${e.place}</span>`:""}</h3>
-        <div style="color:var(--muted);font-size:.9rem">${e.team}</div>
+function renderSources(){
+  $("#rsrc").innerHTML = SOURCES.map(src=>{
+    const list = EVENTS.filter(e=>e.group===src.group);
+    return `<div class="src">
+      <img class="cover" src="${src.photo}" alt="${src.title}" loading="lazy">
+      <div class="head"><h3>${src.title}</h3><span class="loc">${src.loc}</span></div>
+      ${src.coach?`<div class="coach"><b>${src.coach}</b> · ${src.coachLabel}</div>`:""}
+      <div class="team">${src.team}</div>
+      <hr>
+      ${list.length?list.map(e=>`<div class="ev">
+        <div class="d">${e.date}</div>
+        <div class="n">${e.name}${e.place?`<span class="place">${e.place}</span>`:""}</div>
         ${e.games.length?`<ul>${e.games.map(g=>`<li class="${g.r}">${g.t}</li>`).join("")}</ul>`:""}
         ${e.me?`<div class="me">${e.me}</div>`:""}
-        ${e.links.length?`<div class="links">${e.links.map(l=>`<a href="${l.url}" target="_blank" rel="noopener">${l.label} →</a>`).join("")}</div>`:""}
-      </div>
-    </div>`).join("") : `<p class="note">Coming soon.</p>`;
+        ${e.links.length?e.links.map(l=>`<a href="${l.url}" target="_blank" rel="noopener">${l.label} →</a>`).join(" "):""}
+      </div>`).join(""):`<p class="note">Coming soon.</p>`}
+    </div>`;
+  }).join("");
 }
 
-renderVideos("All"); renderEvents("High School");
+renderVideos("All"); renderSources();
 </script>
 </body>
 </html>
