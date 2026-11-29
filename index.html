@@ -191,6 +191,7 @@ nav{background:rgba(255,255,255,.92);box-shadow:0 2px 12px rgba(15,76,138,.08)}
 .event li.w::before{color:#1a8f4a}
 .affil li{color:#0a1f3c}
 .affil img{border-color:rgba(15,76,138,.25)}
+.coach-intro{max-width:760px;line-height:1.75;color:var(--muted);margin:0 0 28px}
 </style>
 </head>
 <body>
@@ -202,6 +203,7 @@ nav{background:rgba(255,255,255,.92);box-shadow:0 2px 12px rgba(15,76,138,.08)}
       <li><a href="#video">Video</a></li>
       <li><a href="#results">Results</a></li>
       <li class="hide-sm"><a href="#profile">Profile</a></li>
+      <li class="hide-sm"><a href="#coaching">Coaching</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
   </div>
@@ -298,7 +300,7 @@ nav{background:rgba(255,255,255,.92);box-shadow:0 2px 12px rgba(15,76,138,.08)}
           <li>2026: PAC Zone Development Blue Team</li>
           <li>2026 US Champion Cup Runner-up — Stanford Water Polo Club</li>
           <li>2026 Junior Olympics, Championship Division, 17th Place — Stanford Water Polo Club</li>
-          <li>Volunteer coach — free summer 2026 swim &amp; water polo clinic for girls ages 6–15</li>
+          <li>Founder &amp; coach — free Summer 2026 swim &amp; water polo clinic, 40+ girls ages 6–15</li>
         </ul>
       </div>
     </div>
@@ -318,6 +320,21 @@ nav{background:rgba(255,255,255,.92);box-shadow:0 2px 12px rgba(15,76,138,.08)}
       <figure><a href="2025-holiday-camp.svg" target="_blank" rel="noopener"><img src="2025-holiday-camp.svg" alt="2025 USA Water Polo Winter Holiday Camp · U.S. Olympic &amp; Paralympic Training Center, Colorado Springs" loading="lazy" onerror="this.closest('figure').remove()"></a><figcaption>2025 USA Water Polo Winter Holiday Camp · U.S. Olympic &amp; Paralympic Training Center, Colorado Springs</figcaption></figure>
       <figure><a href="Golden%20State%20Valkyries.JPG" target="_blank" rel="noopener"><img src="Golden%20State%20Valkyries.JPG" alt="2026.06.16 · Stanford WPC watched the Golden State Valkyries · Chase Center" loading="lazy" onerror="this.closest('figure').remove()"></a><figcaption>2026.06.16 · Stanford WPC watched the Golden State Valkyries · Chase Center</figcaption></figure>
     </div>
+  </div>
+</section>
+
+<!-- ============ SUMMER COACHING ============ -->
+<section id="coaching">
+  <div class="wrap">
+    <div class="label">Giving Back</div>
+    <h2>Summer Coaching</h2>
+    <p class="coach-intro">In Summer 2026, Rachel started and coached a free clinic teaching swimming fundamentals and water polo to <strong>40+ young swimmers</strong>, girls ages 6&ndash;15, in the Bay Area. Families provided the pool; Rachel brought the drills, the coaching and the fun &mdash; at no cost to anyone.</p>
+    <div class="gallery coach-gallery">
+      <figure><a href="https://lh3.googleusercontent.com/d/1IPrOeuk6IjaLt7nmoWv3OWUDEjo3W5UC" target="_blank" rel="noopener"><img src="https://lh3.googleusercontent.com/d/1IPrOeuk6IjaLt7nmoWv3OWUDEjo3W5UC" alt="Summer clinic · Jun 15, 2026" loading="lazy" onerror="this.closest('figure').remove()"></a><figcaption>Summer clinic · Jun 15, 2026</figcaption></figure>
+      <figure><a href="https://lh3.googleusercontent.com/d/1UH3EQli47sv-CgV-TAJP6SjzKJKT4Lpg" target="_blank" rel="noopener"><img src="https://lh3.googleusercontent.com/d/1UH3EQli47sv-CgV-TAJP6SjzKJKT4Lpg" alt="Summer clinic · Jun 16, 2026" loading="lazy" onerror="this.closest('figure').remove()"></a><figcaption>Summer clinic · Jun 16, 2026</figcaption></figure>
+      <figure><a href="https://lh3.googleusercontent.com/d/1FduVBAVMeTbNmDhILx2xBBnq_9bDd_ff" target="_blank" rel="noopener"><img src="https://lh3.googleusercontent.com/d/1FduVBAVMeTbNmDhILx2xBBnq_9bDd_ff" alt="Summer clinic · Jun 25, 2026" loading="lazy" onerror="this.closest('figure').remove()"></a><figcaption>Summer clinic · Jun 25, 2026</figcaption></figure>
+    </div>
+    <p style="text-align:center;margin-top:28px"><a class="btn p" href="coaching/" target="_blank" rel="noopener">View Summer Clinic &rarr;</a></p>
   </div>
 </section>
 
@@ -439,14 +456,14 @@ renderVideos("All"); renderSources();
 <script>
 (function(){
   const lb=document.getElementById('lb'),img=document.getElementById('lbimg'),cap=document.getElementById('lbcap'),cnt=document.getElementById('lbcnt');
-  let items=[],i=0;
-  function list(){return [...document.querySelectorAll('.gallery figure')];}
+  let items=[],i=0,cur=null;
+  function list(){return cur?[...cur.querySelectorAll('figure')]:[];}
   function show(k){items=list();if(!items.length)return;i=(k+items.length)%items.length;const f=items[i];
     img.src=f.querySelector('a').getAttribute('href');img.alt=f.querySelector('img').alt;
     cap.textContent=f.querySelector('figcaption').textContent;cnt.textContent=(i+1)+' / '+items.length;}
   function open(k){show(k);lb.classList.add('open');lb.setAttribute('aria-hidden','false');document.body.style.overflow='hidden';}
   function close(){lb.classList.remove('open');lb.setAttribute('aria-hidden','true');document.body.style.overflow='';}
-  document.addEventListener('click',e=>{const a=e.target.closest('.gallery a');if(!a)return;e.preventDefault();open(list().indexOf(a.closest('figure')));});
+  document.addEventListener('click',e=>{const a=e.target.closest('.gallery a');if(!a)return;e.preventDefault();cur=a.closest('.gallery');open(list().indexOf(a.closest('figure')));});
   lb.querySelector('.prev').onclick=e=>{e.stopPropagation();show(i-1);};
   lb.querySelector('.next').onclick=e=>{e.stopPropagation();show(i+1);};
   lb.querySelector('.close').onclick=close;
