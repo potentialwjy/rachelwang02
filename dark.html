@@ -110,7 +110,8 @@ td:first-child,th:first-child{text-align:left}
 .card h3{font-size:1.6rem;color:var(--aqua);margin-bottom:12px}
 .card ul{list-style:none}
 .card li{padding:7px 0;border-bottom:1px solid rgba(72,202,228,.08);display:flex;justify-content:space-between;gap:16px}
-.card li span:first-child{color:var(--muted)}
+.card li span:first-child{color:var(--muted);flex-shrink:0;white-space:nowrap}
+.card li span:last-child{text-align:right}
 .ach li{display:block}
 .ach li::before{content:"★ ";color:var(--gold)}
 @media(max-width:760px){.two{grid-template-columns:1fr}}
@@ -221,7 +222,7 @@ footer{padding:28px 0;text-align:center;color:var(--muted);font-size:.82rem;bord
       <div class="card">
         <h3>Academic</h3>
         <ul>
-          <li><span>Graduation Year</span><span>2030 (Freshman, 2026&ndash;27)</span></li>
+          <li><span>Graduation Year</span><span>2030 (Freshman, 2026&ndash;2027)</span></li>
           <li><span>GPA (UW / W)</span><span class="tbd">TBD</span></li>
           <li><span>Test Scores</span><span class="tbd">optional</span></li>
           <li><span>Intended Major</span><span class="tbd">optional</span></li>
