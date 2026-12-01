@@ -193,6 +193,17 @@ nav{background:rgba(255,255,255,.92);box-shadow:0 2px 12px rgba(15,76,138,.08)}
 .affil li{color:#0a1f3c}
 .affil img{border-color:rgba(15,76,138,.25)}
 .coach-intro{max-width:760px;line-height:1.75;color:var(--muted);margin:0 0 28px}
+/* photo wall gallery */
+#gallery .gallery{display:block;columns:3 230px;column-gap:20px}
+#gallery .gallery figure{display:inline-block;width:100%;break-inside:avoid;margin:0 0 20px;padding:8px;background:#fff;border:0;border-radius:6px;box-shadow:0 8px 24px rgba(15,76,138,.16);transition:transform .25s,box-shadow .25s}
+#gallery .gallery figure:hover{transform:translateY(-4px);box-shadow:0 14px 32px rgba(15,76,138,.24)}
+#gallery .gallery a{aspect-ratio:4/3;border-radius:3px}
+#gallery .gallery figure.sq a{aspect-ratio:1/1}
+#gallery .gallery figure.tall a{aspect-ratio:4/5}
+#gallery .gallery figure.port a{aspect-ratio:3/4}
+#gallery .gallery a:hover img{transform:scale(1.03)}
+#gallery .gallery figcaption{background:#0a1f3c;color:#eef5fb;padding:9px 12px;font-size:.82rem;line-height:1.45;border-radius:0 0 3px 3px}
+@media(max-width:640px){#gallery .gallery{columns:2;column-gap:12px}#gallery .gallery figure{padding:5px;margin-bottom:12px}#gallery .gallery figcaption{font-size:.72rem;padding:7px 8px}}
 </style>
 </head>
 <body>
@@ -317,9 +328,9 @@ nav{background:rgba(255,255,255,.92);box-shadow:0 2px 12px rgba(15,76,138,.08)}
       <figure><a href="2026_Mitty_CCS.JPG" target="_blank" rel="noopener"><img src="2026_Mitty_CCS.JPG" alt="2026 CCS Division 1 Runner-up · Archbishop Mitty Varsity" loading="lazy" onerror="this.closest('figure').remove()"></a><figcaption>2026 CCS Division 1 Runner-up · Archbishop Mitty Varsity</figcaption></figure>
       <figure><a href="2026_USA%20Champion%20Cup.JPG" target="_blank" rel="noopener"><img src="2026_USA%20Champion%20Cup.JPG" alt="2026 US Champion Cup · Runner-up · Stanford WPC" loading="lazy" onerror="this.closest('figure').remove()"></a><figcaption>2026 US Champion Cup · Runner-up · Stanford WPC</figcaption></figure>
       <figure><a href="2026%20ODP.JPG" target="_blank" rel="noopener"><img src="2026%20ODP.JPG" alt="2026 PAC Zone Development Blue Team · USA Water Polo ODP" loading="lazy" onerror="this.closest('figure').remove()"></a><figcaption>2026 PAC Zone Development Blue Team · USA Water Polo ODP</figcaption></figure>
-      <figure><a href="Rachel%20in%20water2.JPG" target="_blank" rel="noopener"><img src="Rachel%20in%20water2.JPG" alt="In action · Archbishop Mitty" loading="lazy" onerror="this.closest('figure').remove()"></a><figcaption>In action · Archbishop Mitty</figcaption></figure>
-      <figure><a href="2025-holiday-camp.svg" target="_blank" rel="noopener"><img src="2025-holiday-camp.svg" alt="2025 USA Water Polo Winter Holiday Camp · U.S. Olympic &amp; Paralympic Training Center, Colorado Springs" loading="lazy" onerror="this.closest('figure').remove()"></a><figcaption>2025 USA Water Polo Winter Holiday Camp · U.S. Olympic &amp; Paralympic Training Center, Colorado Springs</figcaption></figure>
-      <figure><a href="Golden%20State%20Valkyries.JPG" target="_blank" rel="noopener"><img src="Golden%20State%20Valkyries.JPG" alt="2026.06.16 · Stanford WPC watched the Golden State Valkyries · Chase Center" loading="lazy" onerror="this.closest('figure').remove()"></a><figcaption>2026.06.16 · Stanford WPC watched the Golden State Valkyries · Chase Center</figcaption></figure>
+      <figure class="tall"><a href="Rachel%20in%20water2.JPG" target="_blank" rel="noopener"><img src="Rachel%20in%20water2.JPG" alt="In action · Archbishop Mitty" loading="lazy" onerror="this.closest('figure').remove()"></a><figcaption>In action · Archbishop Mitty</figcaption></figure>
+      <figure class="port"><a href="2025-holiday-camp.svg" target="_blank" rel="noopener"><img src="2025-holiday-camp.svg" alt="2025 USA Water Polo Winter Holiday Camp · U.S. Olympic &amp; Paralympic Training Center, Colorado Springs" loading="lazy" onerror="this.closest('figure').remove()"></a><figcaption>2025 USA Water Polo Winter Holiday Camp · U.S. Olympic &amp; Paralympic Training Center, Colorado Springs</figcaption></figure>
+      <figure class="sq"><a href="Golden%20State%20Valkyries.JPG" target="_blank" rel="noopener"><img src="Golden%20State%20Valkyries.JPG" alt="2026.06.16 · Stanford WPC watched the Golden State Valkyries · Chase Center" loading="lazy" onerror="this.closest('figure').remove()"></a><figcaption>2026.06.16 · Stanford WPC watched the Golden State Valkyries · Chase Center</figcaption></figure>
     </div>
   </div>
 </section>
