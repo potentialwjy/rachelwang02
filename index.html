@@ -225,22 +225,6 @@ nav{background:rgba(255,255,255,.92);box-shadow:0 2px 12px rgba(15,76,138,.08)}
 #gallery .gallery a:hover img{transform:scale(1.03)}
 #gallery .gallery figcaption{background:#0a1f3c;color:#eef5fb;padding:9px 12px;font-size:.82rem;line-height:1.45;border-radius:0 0 3px 3px}
 @media(max-width:640px){#gallery .gallery{columns:2;column-gap:12px}#gallery .gallery figure{padding:5px;margin-bottom:12px}#gallery .gallery figcaption{font-size:.72rem;padding:7px 8px}}
-/* ===== JOURNEY / TRAJECTORY ===== */
-#journey .lead{color:var(--muted);max-width:640px;margin:10px 0 40px;font-size:1.05rem}
-#journey .lead b{color:var(--white)}
-.tl{list-style:none;display:grid;grid-template-columns:repeat(5,1fr);gap:16px;align-items:end;position:relative}
-.tl>li{position:relative;background:var(--deep);border:1px solid var(--line);border-top:4px solid var(--cyan);border-radius:10px;padding:18px 16px 16px}
-.tl>li:nth-child(1){margin-bottom:0}.tl>li:nth-child(2){margin-bottom:22px}.tl>li:nth-child(3){margin-bottom:44px}.tl>li:nth-child(4){margin-bottom:66px}.tl>li:nth-child(5){margin-bottom:88px}
-.tl>li.now{border-top-color:var(--gold)}
-.tl .yr{font-family:'Bebas Neue',sans-serif;font-size:1.9rem;line-height:1;color:var(--cyan)}
-.tl>li.now .yr{color:var(--gold)}
-.tl .st{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:4px 0 10px}
-.tl h3{font-size:1rem;line-height:1.3;margin-bottom:8px}
-.tl ul{list-style:none;font-size:.86rem;color:var(--muted);line-height:1.45}
-.tl ul li{all:unset;display:block;padding-left:12px;position:relative;margin-top:5px}
-.tl ul li:before{content:"";position:absolute;left:0;top:.55em;width:5px;height:5px;border-radius:50%;background:var(--cyan)}
-.tl-axis{margin-top:14px;height:3px;border-radius:3px;background:linear-gradient(90deg,var(--line),var(--cyan),var(--gold))}
-@media(max-width:900px){.tl{grid-template-columns:1fr;gap:14px;padding-left:22px;border-left:3px solid var(--cyan)}.tl>li{margin-bottom:0!important}.tl>li:after{content:"";position:absolute;left:-31px;top:22px;width:13px;height:13px;border-radius:50%;background:var(--cyan);border:3px solid var(--navy)}.tl>li.now:after{background:var(--gold)}.tl ul li:after{display:none}.tl-axis{display:none}}
 </style>
 </head>
 <body>
@@ -249,7 +233,6 @@ nav{background:rgba(255,255,255,.92);box-shadow:0 2px 12px rgba(15,76,138,.08)}
   <div class="wrap">
     <a class="brand" href="#top">RACHEL <span>WANG</span></a>
     <ul>
-      <li class="hide-sm"><a href="#journey">Journey</a></li>
       <li><a href="#video">Video</a></li>
       <li><a href="#results">Results</a></li>
       <li class="hide-sm"><a href="#profile">Profile</a></li>
@@ -289,28 +272,6 @@ nav{background:rgba(255,255,255,.92);box-shadow:0 2px 12px rgba(15,76,138,.08)}
     </div>
   </div>
 </header>
-
-<!-- ============ JOURNEY ============ -->
-<section id="journey">
-  <div class="wrap">
-    <div class="label">Trajectory</div>
-    <h2>Three Years In</h2>
-    <p class="lead">Started water polo in <b>2024</b>. By fall 2026, <b>the only freshman on Archbishop Mitty&rsquo;s varsity</b>, in the WCAL.</p>
-    <ol class="tl">
-      <li><div class="yr">2024</div><div class="st">Year 1</div><h3>Starts water polo</h3>
-        <ul><li>USA Water Polo SJSU Winter Camp</li></ul></li>
-      <li><div class="yr">2025</div><div class="st">Year 2</div><h3>Olympic Training Center</h3>
-        <ul><li>USA Water Polo ODP Winter Holiday Camp</li><li>U.S. Olympic &amp; Paralympic Training Center, Colorado Springs</li></ul></li>
-      <li><div class="yr">2026</div><div class="st">Club &amp; ODP</div><h3>National stage</h3>
-        <ul><li>PAC Zone Development Blue Team</li><li>US Champion Cup &mdash; Runner-up (Stanford WPC)</li><li>Junior Olympics, Championship Division &mdash; 17th</li></ul></li>
-      <li><div class="yr">Summer 2026</div><div class="st">Leadership</div><h3>Founds a free clinic</h3>
-        <ul><li>Coached 40+ girls, ages 6&ndash;15, in swimming and water polo</li></ul></li>
-      <li class="now"><div class="yr">Fall 2026</div><div class="st">Freshman &middot; Now</div><h3>Varsity as a freshman</h3>
-        <ul><li>Only freshman on Archbishop Mitty Varsity</li><li>CCS Division 1 &mdash; Runner-up</li><li>Tri-Valley Championship Division &mdash; 5th</li></ul></li>
-    </ol>
-    <div class="tl-axis"></div>
-  </div>
-</section>
 
 <!-- ============ VIDEO ============ -->
 <section id="video">
